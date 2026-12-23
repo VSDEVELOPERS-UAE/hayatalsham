@@ -46,3 +46,6 @@ footer h4{color:#fff;margin-bottom:14px}
 footer a{color:#cfc3ae;text-decoration:none;display:block;margin-bottom:8px;font-size:14px}
 .copy{text-align:center;border-top:1px solid #332a1e;margin-top:36px;padding-top:20px;font-size:13px}
 @media(max-width:760px){.menu{display:none}.hero h1{font-size:30px}section{padding:56px 6%}}
+.tag{display:inline-block;background:#f3e7d3;color:var(--gold);font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;padding:3px 10px;border-radius:20px;margin-bottom:8px}
+.pack{margin-top:10px;font-size:12px!important;color:var(--gold)!important;font-weight:600}
+.product img{height:170px}
